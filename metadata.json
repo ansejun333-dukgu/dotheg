@@ -1,0 +1,6 @@
+{
+  "name": "가든 두더지 잡기",
+  "description": "30초 동안 9개의 정원 구멍에서 0.8초마다 등장하는 두더지를 잡는 가든 아케이드 게임입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
